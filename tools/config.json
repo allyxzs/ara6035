@@ -1,0 +1,33 @@
+{
+ "n": 6035,
+ "name": "Local Commerce Curator",
+ "function": "Collection of service cards and contacts",
+ "palette": "#bdb2ff",
+ "layout": "dial",
+ "port": 60350,
+ "defaults": [
+  82.0,
+  20.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  61.5,
+  8.79,
+  34.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (local shops and services)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M26 96 V50 h68 v46 M26 50 l6-24 h56 l6 24 M44 96 V70 h32 v26\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
