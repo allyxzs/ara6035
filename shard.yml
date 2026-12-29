@@ -1,0 +1,10 @@
+name: ara6035
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Local Commerce Curator — Collection of service cards and contacts (ARA 6035, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6035:
+    main: src/main.cr
